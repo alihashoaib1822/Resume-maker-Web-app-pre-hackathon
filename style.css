@@ -1,0 +1,122 @@
+body {
+    font-family: 'Arial', sans-serif;
+}
+.card {
+    border-radius: 15px;
+}
+h2 {
+    color: #0d6efd;
+}
+textarea {
+    resize: none;
+}
+.btn {
+    border-radius: 50px;
+}
+/* ===== Body & Global ===== */
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #f5f7fa;
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+
+/* ===== Container Heading ===== */
+h2 {
+    font-weight: 700;
+    color: #0d6efd;
+    letter-spacing: 1px;
+}
+
+/* ===== Resume Cards ===== */
+#resumeList .card {
+    border-radius: 15px;
+    background: #ffffff;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+    padding: 25px;
+}
+
+#resumeList .card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+}
+
+/* ===== Card Headings ===== */
+#resumeList .card h5 {
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: #0d6efd;
+    margin-bottom: 10px;
+}
+
+/* ===== Resume Info ===== */
+#resumeList .card p {
+    font-size: 0.95rem;
+    margin-bottom: 8px;
+    color: #555;
+}
+
+#resumeList .card p strong {
+    color: #000;
+}
+
+/* ===== Buttons Styling ===== */
+#resumeList .btn {
+    border-radius: 50px;
+    padding: 5px 18px;
+    font-size: 0.85rem;
+    font-weight: 500;
+    transition: all 0.3s;
+}
+
+#resumeList .btn-warning {
+    background-color: #ffc107;
+    border: none;
+    color: #fff;
+}
+
+#resumeList .btn-warning:hover {
+    background-color: #e0a800;
+}
+
+#resumeList .btn-danger {
+    background-color: #dc3545;
+    border: none;
+    color: #fff;
+}
+
+#resumeList .btn-danger:hover {
+    background-color: #b02a37;
+}
+
+/* ===== Responsive Cards ===== */
+@media (max-width: 768px) {
+    #resumeList .card {
+        padding: 20px;
+    }
+    #resumeList .card h5 {
+        font-size: 1.3rem;
+    }
+}
+
+/* ===== No Resume Message ===== */
+#resumeList p.text-center {
+    font-size: 1.1rem;
+    font-weight: 500;
+    color: #777;
+    margin-top: 50px;
+}
+
+/* ===== Optional: Add Gradient Border to Cards ===== */
+#resumeList .card {
+    border-left: 5px solid #0d6efd;
+}
+
+/* ===== Smooth Font Rendering ===== */
+body, button, input, textarea {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
